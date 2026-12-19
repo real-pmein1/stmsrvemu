@@ -24,6 +24,7 @@ use_emu_console=false						; Enables the New Terminal UI (Default: false)
 tinserver_ip=127.0.0.1						; Used to specify tinserver IP when using 2013 steam clients.
 run_all_servers=true						; starts all servers, even servers that arent supported by your current steam client version (warning: opens all stmserver ports!) (NOTE: does not override enable_ftp) (Default: true)
 enable_firehol=true						; Enables the firehol IP blacklisting service (Default: true)
+enable_netapi_blocklist=false					; Also blocks the NetAPI list of IPs that attacked honeypots in the last 48 hours (netapi.com, free, CC BY 4.0, re-downloaded hourly) (Default: false)
 auto_friend_later_clients=true                                                                       ; Automatically accepts friend invitiations for steam clients which use protocol v65550+ due to steam using the community website to accept requests instead of the client (Default: true)
 
 ;   Auto Blob

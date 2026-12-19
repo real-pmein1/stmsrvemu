@@ -73,6 +73,7 @@ def read_config():
             'ip_blacklist':                        "ip_blacklist.txt",
             'ip_whitelist':                        "ip_whitelist.txt",
             'enable_firehol':                      "true",
+            'enable_netapi_blocklist':             "false",
 
             # Email/SMTP Configurations
             'smtp_enabled':                        "false",

@@ -520,6 +520,9 @@ class ImpSocket(object):
             #log.debug("IP blocked by FireHOL")
             return False
 
+        if config["enable_netapi_blocklist"].lower() == "true" and fireHOL_manager.is_netapi_listed(ip_address):
+            return False
+
         if self.use_blacklist and ip_address in ImpSocket.blacklist:
             return False
         return True
